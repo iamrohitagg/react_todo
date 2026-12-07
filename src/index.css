@@ -1,13 +1,51 @@
+:root {
+  --bg: #f4f5fb;
+  --bg-accent: #e9e7ff;
+  --card: #ffffff;
+  --text: #1f2333;
+  --muted: #8a8fa3;
+  --border: #eceef5;
+  --primary: #6366f1;
+  --primary-hover: #4f46e5;
+  --success: #10b981;
+  --danger: #ef4444;
+  --shadow: 0 1px 2px rgba(31, 35, 51, 0.04), 0 12px 32px -8px rgba(31, 35, 51, 0.12);
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1117;
+    --bg-accent: #1b1a33;
+    --card: #181b24;
+    --text: #e7e9f1;
+    --muted: #7c8296;
+    --border: #262a36;
+    --primary: #818cf8;
+    --primary-hover: #a5b4fc;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 32px -8px rgba(0, 0, 0, 0.6);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
-    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+  min-height: 100vh;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
     sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at top, var(--bg-accent), var(--bg) 60%) fixed;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
-    monospace;
+button,
+input {
+  font: inherit;
+  color: inherit;
 }
